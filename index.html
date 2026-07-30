@@ -1,338 +1,775 @@
-<!DOCTYPE html><html class="light" lang="en" style=""><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Freedom 250 - American Corner Sabah</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "inverse-surface": "#30312e",
-                        "secondary-container": "#fd726e",
-                        "surface-bright": "#fbf9f5",
-                        "on-tertiary-fixed": "#241a00",
-                        "on-secondary-fixed-variant": "#891c21",
-                        "tertiary": "#735c00",
-                        "secondary-fixed": "#ffdad7",
-                        "pending-brown": "#736B5E",
-                        "on-surface-variant": "#44474d",
-                        "on-primary-fixed": "#0d1c32",
-                        "inverse-primary": "#b9c7e4",
-                        "ink-black": "#1A1A1A",
-                        "surface-container-high": "#eae8e4",
-                        "on-primary-fixed-variant": "#39475f",
-                        "on-secondary": "#ffffff",
-                        "primary": "#000000",
-                        "surface": "#fbf9f5",
-                        "error-container": "#ffdad6",
-                        "inverse-on-surface": "#f2f0ed",
-                        "secondary-fixed-dim": "#ffb3af",
-                        "on-error": "#ffffff",
-                        "error": "#ba1a1a",
-                        "on-secondary-container": "#6f0611",
-                        "on-tertiary": "#ffffff",
-                        "on-tertiary-fixed-variant": "#574500",
-                        "gold-trim": "#C5A059",
-                        "on-tertiary-container": "#4e3d00",
-                        "primary-fixed": "#d6e3ff",
-                        "surface-container": "#efeeea",
-                        "primary-fixed-dim": "#b9c7e4",
-                        "surface-container-highest": "#e4e2de",
-                        "tertiary-container": "#cba72f",
-                        "on-primary-container": "#76849f",
-                        "primary-container": "#0d1c32",
-                        "surface-dim": "#dbdad6",
-                        "on-primary": "#ffffff",
-                        "on-error-container": "#93000a",
-                        "on-background": "#1b1c1a",
-                        "outline": "#75777e",
-                        "tertiary-fixed": "#ffe088",
-                        "background": "#fbf9f5",
-                        "surface-container-low": "#f5f3ef",
-                        "surface-tint": "#515f78",
-                        "surface-variant": "#e4e2de",
-                        "outline-variant": "#c5c6cd",
-                        "state-gray": "#4A4A4A",
-                        "on-surface": "#1b1c1a",
-                        "tertiary-fixed-dim": "#e9c349",
-                        "parchment-deep": "#F4EFE6",
-                        "surface-container-lowest": "#ffffff",
-                        "on-secondary-fixed": "#410005",
-                        "secondary": "#a93535"
-                    },
-                    borderRadius: {
-                        DEFAULT: "0.125rem",
-                        lg: "0.25rem",
-                        xl: "0.5rem",
-                        full: "0.75rem"
-                    },
-                    spacing: {
-                        "timeline-track": "32px",
-                        "gutter": "24px",
-                        "margin-mobile": "16px",
-                        "unit": "4px",
-                        "section-gap": "64px",
-                        "margin-desktop": "48px"
-                    },
-                    fontFamily: {
-                        "headline-sm": ["Cinzel"],
-                        "headline-md": ["Cinzel"],
-                        "body-md": ["Public Sans"],
-                        "schedule-time": ["Public Sans"],
-                        "label-caps": ["Public Sans"],
-                        "body-lg": ["Public Sans"],
-                        "headline-lg": ["Cinzel"],
-                        "headline-lg-mobile": ["Cinzel"]
-                    },
-                    fontSize: {
-                        "headline-sm": ["24px", { lineHeight: "32px", fontWeight: "600" }],
-                        "headline-md": ["32px", { lineHeight: "40px", letterSpacing: "0.02em", fontWeight: "700" }],
-                        "body-md": ["16px", { lineHeight: "26px", fontWeight: "400" }],
-                        "schedule-time": ["14px", { lineHeight: "20px", fontWeight: "600" }],
-                        "label-caps": ["12px", { lineHeight: "16px", letterSpacing: "0.12em", fontWeight: "700" }],
-                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-                        "headline-lg": ["48px", { lineHeight: "56px", letterSpacing: "0.03em", fontWeight: "700" }],
-                        "headline-lg-mobile": ["32px", { lineHeight: "40px", fontWeight: "700" }]
-                    },
-                    backgroundImage: {
-                        'parchment-pattern': "url('data:image/svg+xml,%3Csvg width=\\'20\\' height=\\'20\\' viewBox=\\'0 0 20 20\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cg fill=\\'%23c5a059\\' fill-opacity=\\'0.05\\' fill-rule=\\'evenodd\\'%3E%3Ccircle cx=\\'3\\' cy=\\'3\\' r=\\'3\\'/%3E%3Ccircle cx=\\'13\\' cy=\\'13\\' r=\\'3\\'/%3E%3C/g%3E%3C/svg%3E')"
-                    }
-                }
-            }
-        }
+<!doctype html>
+
+<html class="light" lang="en" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Freedom 250 - American Corner Sabah</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Public+Sans:wght@400;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#30312e",
+              "secondary-container": "#fd726e",
+              "surface-bright": "#fbf9f5",
+              "on-tertiary-fixed": "#241a00",
+              "on-secondary-fixed-variant": "#891c21",
+              tertiary: "#735c00",
+              "secondary-fixed": "#ffdad7",
+              "pending-brown": "#736B5E",
+              "on-surface-variant": "#44474d",
+              "on-primary-fixed": "#0d1c32",
+              "inverse-primary": "#b9c7e4",
+              "ink-black": "#1A1A1A",
+              "surface-container-high": "#eae8e4",
+              "on-primary-fixed-variant": "#39475f",
+              "on-secondary": "#ffffff",
+              primary: "#000000",
+              surface: "#fbf9f5",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f2f0ed",
+              "secondary-fixed-dim": "#ffb3af",
+              "on-error": "#ffffff",
+              error: "#ba1a1a",
+              "on-secondary-container": "#6f0611",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed-variant": "#574500",
+              "gold-trim": "#C5A059",
+              "on-tertiary-container": "#4e3d00",
+              "primary-fixed": "#d6e3ff",
+              "surface-container": "#efeeea",
+              "primary-fixed-dim": "#b9c7e4",
+              "surface-container-highest": "#e4e2de",
+              "tertiary-container": "#cba72f",
+              "on-primary-container": "#76849f",
+              "primary-container": "#0d1c32",
+              "surface-dim": "#dbdad6",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-background": "#1b1c1a",
+              outline: "#75777e",
+              "tertiary-fixed": "#ffe088",
+              background: "#fbf9f5",
+              "surface-container-low": "#f5f3ef",
+              "surface-tint": "#515f78",
+              "surface-variant": "#e4e2de",
+              "outline-variant": "#c5c6cd",
+              "state-gray": "#4A4A4A",
+              "on-surface": "#1b1c1a",
+              "tertiary-fixed-dim": "#e9c349",
+              "parchment-deep": "#F4EFE6",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#410005",
+              secondary: "#a93535",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "timeline-track": "32px",
+              gutter: "24px",
+              "margin-mobile": "16px",
+              unit: "4px",
+              "section-gap": "64px",
+              "margin-desktop": "48px",
+            },
+            fontFamily: {
+              "headline-sm": ["Cinzel"],
+              "headline-md": ["Cinzel"],
+              "body-md": ["Public Sans"],
+              "schedule-time": ["Public Sans"],
+              "label-caps": ["Public Sans"],
+              "body-lg": ["Public Sans"],
+              "headline-lg": ["Cinzel"],
+              "headline-lg-mobile": ["Cinzel"],
+            },
+            fontSize: {
+              "headline-sm": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-md": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "26px", fontWeight: "400" }],
+              "schedule-time": [
+                "14px",
+                { lineHeight: "20px", fontWeight: "600" },
+              ],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.12em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "700" },
+              ],
+            },
+            backgroundImage: {
+              "parchment-pattern":
+                "url('data:image/svg+xml,%3Csvg width=\\'20\\' height=\\'20\\' viewBox=\\'0 0 20 20\\' xmlns=\\'http://www.w3.org/2000/svg\\'%3E%3Cg fill=\\'%23c5a059\\' fill-opacity=\\'0.05\\' fill-rule=\\'evenodd\\'%3E%3Ccircle cx=\\'3\\' cy=\\'3\\' r=\\'3\\'/%3E%3Ccircle cx=\\'13\\' cy=\\'13\\' r=\\'3\\'/%3E%3C/g%3E%3C/svg%3E')",
+            },
+          },
+        },
+      };
     </script>
-<style>
-        .texture-overlay {
-            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(197, 160, 89, 0.03) 10px, rgba(197, 160, 89, 0.03) 20px);
-        }
+    <style>
+      .texture-overlay {
+        background-image: repeating-linear-gradient(
+          45deg,
+          transparent,
+          transparent 10px,
+          rgba(197, 160, 89, 0.03) 10px,
+          rgba(197, 160, 89, 0.03) 20px
+        );
+      }
     </style>
-</head>
-<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col relative overflow-x-hidden">
-<div class="fixed inset-0 pointer-events-none bg-parchment-pattern opacity-50 z-[-1]"></div>
-<!-- TopNavBar -->
-<main class="flex-grow">
-<!-- Hero Section -->
-<section class="relative pt-24 pb-24 px-margin-mobile md:px-margin-desktop overflow-hidden border-b border-gold-trim/30 bg-parchment-deep"><div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
-<div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12 border-b border-gold-trim/20 pb-8"><div class="order-1 md:order-1 flex justify-center w-full md:w-auto">
-<img alt="Freedom 250 Flag" class="h-12 md:h-16 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAujMdP99k8PWCHdS1e6xXc9ILy9G0G40TezhFb5dFHPQWhC1rHcPAgKnbrOcUMS-wwUR8EhZwhFzE0y3jJZiNaG1b_e0xqfphIdWAwjHk6Yo5X7nnfmDDswXaftdLt037vNIBEEc41xx9HJWsW5o3OB3BmhDAogkLLPL5REMBu883jyPjvYiOLA6Xb8GjFWWXJKMQmMnE_IfDdLA0xPnn2OCz8wkQgSmVFzKUwV8JhJk29A7FXJpfsVeQLgaWP6YWij7x27JOEtP8">
-</div>
-<div class="order-2 md:order-3 flex justify-center w-full md:w-auto">
-<img alt="U.S. Department of State Seal" class="h-12 md:h-16 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8cZURbqNaERkVGwGZSvEyouTt-0Lr3V46gLW-aaiGkr03dHB0NuDY6NQz7oFfke_pulv-FFyryF3Bx4AxDGfcQBfbDwTwZ3CfeS3aprn1jOGVAYVhsjszrWqeSzyEk7GO3YV4Mx03gL39-A9JPXHB_jytB3E3DV77y_XbScMT9jvpYWXalbfyRYKiQwzrsEsFg3KIfEWJX08M1mPsOS2RNMb5kDqeCCZ186ynVVATTtAk0kbrr2-lytijxWlCWtwvH3CjZ2VFCaM">
-</div>
-<div class="order-3 md:order-2 flex flex-col items-center w-full md:w-auto">
-<img alt="American Corner Sabah Logo" class="h-12 md:h-16 w-auto object-contain mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPgSq0DSUnx1SneEmGjFcsq88UOJ6AyoxrNgaiQBW-5wrjIQ5v396wJzjcYDlu8CD9FK8MDUlo88Iy4i-ix5hnGSlNK0ZwkTtpN6WQIvOQPMEPMuOzCVR_fG16sHA6yIZC8BDSWgKVrxLsCBKPY33xmm1SSq2WQ_mgvo8YW6EMZoQctQUdtFzebcG7uxDAVzDIw-oXP9JBvhwe2comNaALEBFwUQq3OOO9cBFsdA4sa0MEzCLDGDVVCuvzEoUQi1Z4FRaeF_MLYsE">
-<p class="font-label-caps text-label-caps text-gold-trim uppercase tracking-[0.3em] text-center">American Corner Sabah presents</p>
-</div></div>
-<div class="text-center max-w-4xl mx-auto">
-<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-12 tracking-widest">FREEDOM 250</h1>
-<div class="inline-flex flex-col md:flex-row items-center justify-center gap-8 px-12 py-6 bg-surface-container-lowest border-2 border-gold-trim/30 rounded-full shadow-2xl">
-<div class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary">
-<span class="material-symbols-outlined text-gold-trim">calendar_today</span>
-<span class="uppercase tracking-wider">1–7 September 2026</span>
-</div>
-<div class="hidden md:block w-[2px] h-6 bg-gold-trim/20"></div>
-<div class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary">
-<span class="material-symbols-outlined text-gold-trim">location_on</span>
-<span class="uppercase tracking-wider">Sabah State Library, Tanjung Aru Branch</span>
-</div>
-<div class="hidden md:block w-[2px] h-6 bg-gold-trim/20"></div>
-<div class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary">
-<span class="material-symbols-outlined text-gold-trim">schedule</span>
-<span class="uppercase tracking-wider">9:00 AM – 6:00 PM</span>
-</div>
-</div>
-</div>
-</div></section>
-<!-- About Section -->
-<!-- Chronological Spine (Schedule) -->
-<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-parchment-deep border-y border-gold-trim/20 relative" id="schedule">
-<div class="texture-overlay absolute inset-0 opacity-50 z-0"></div>
-<div class="max-w-5xl mx-auto relative z-10">
-<div class="text-center mb-16">
-<h2 class="font-headline-md text-headline-md text-primary mb-2">Program Schedule</h2>
-<p class="font-label-caps text-label-caps text-gold-trim uppercase">1–7 September 2026</p>
-</div>
-<!-- Timeline Grid -->
-<div class="relative grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-0">
-<!-- Timeline Track (Desktop central, Mobile left) -->
-<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-[2px] bg-gold-trim/40 -translate-x-1/2 z-0"></div>
-<div class="md:hidden absolute left-4 top-0 bottom-0 w-[2px] bg-gold-trim/40 z-0"></div>
-<!-- Sept 1 -->
-<div class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12">
-<div class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0">
-<h3 class="font-headline-sm text-headline-sm text-secondary">1 September 2026</h3>
-<p class="font-label-caps text-label-caps text-on-surface-variant">(Tuesday)</p>
-</div>
-<!-- Marker -->
-<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center">
-                            ★
-                        </div>
-<div class="md:w-1/2 md:pl-12 pl-10 w-full">
-<div class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">9:00 AM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - Charade</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour 53 mins)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">11:30 AM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - The Golden Twenties</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">1:00 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - Maker: An Exploration of the Maker Movement in America</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour 6 mins)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">2:30 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - His Girl Friday</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour 32 mins)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">4:30 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - Night of the Living Dead</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour 36 mins)</p>
-</div>
-</div>
-</div>
-<!-- Sept 2 -->
-<div class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12">
-<div class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0 md:order-1 order-1">
-<h3 class="font-headline-sm text-headline-sm text-primary-container">2 September 2026</h3>
-<p class="font-label-caps text-label-caps text-on-surface-variant">(Wednesday)</p>
-</div>
-<!-- Marker -->
-<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center">
-                            ★
-                        </div>
-<div class="md:w-1/2 md:pl-12 pl-10 w-full md:order-2 order-2">
-<div class="bg-surface-container-lowest border-l-4 border-primary-container p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden">
-<div class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20">Invited Only</div>
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">10:00 AM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Exhibition Guided Tour, Trivia &amp; Film Screening</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(4 hours)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-primary-container p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4">
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">3:00 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Film Screening - Plan 9 from Outer Space</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(1 hour 19 mins)</p>
-</div>
-</div>
-</div>
-<!-- Sept 3 -->
-<div class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12">
-<div class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0">
-<h3 class="font-headline-sm text-headline-sm text-tertiary">3 September 2026</h3>
-<p class="font-label-caps text-label-caps text-on-surface-variant">(Thursday)</p>
-</div>
-<!-- Marker -->
-<div class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center">
-                            ★
-                        </div>
-<div class="md:w-1/2 md:pl-12 pl-10 w-full">
-<div class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden">
-<div class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20">Invited Only</div>
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">9:00 AM</span>
-<span class="font-body-md text-body-md text-primary font-medium">McDermott STEM Workshop Session 1</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(2 hours)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden">
-<div class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20">Invited Only</div>
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">11:00 AM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Exhibition Guided Tour &amp; Trivia</span>
-</div>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden">
-<div class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20">Invited Only</div>
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">2:00 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">McDermott STEM Workshop Session 2</span>
-</div>
-<p class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]">(2 hours)</p>
-</div>
-<div class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden">
-<div class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20">Invited Only</div>
-<div class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20">
-<span class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]">4:00 PM</span>
-<span class="font-body-md text-body-md text-primary font-medium">Exhibition Guided Tour &amp; Trivia</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Sept 4-7 Pending -->
-
-</div>
-</div>
-</section>
-<!-- Exhibition Areas (Bento Grid Style) -->
-<!-- Visit Info -->
-<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-parchment-deep border-t border-gold-trim/20" id="visit">
-<div class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center">
-<div class="flex-1">
-<h2 class="font-headline-md text-headline-md text-primary mb-6">Plan Your Visit</h2>
-<div class="space-y-6">
-<div class="flex items-start gap-4">
-<span class="material-symbols-outlined text-secondary mt-1">location_on</span>
-<div>
-<h4 class="font-label-caps text-label-caps text-outline uppercase mb-1">Location</h4>
-<p class="font-body-md text-body-md text-primary font-bold">Sabah State Library (Tanjung Aru Branch)</p>
-<p class="font-body-md text-body-md text-on-surface-variant">Pekan Tanjung Aru, 88100<br>Kota Kinabalu, Sabah</p>
-</div>
-</div>
-<div class="flex items-start gap-4">
-<span class="material-symbols-outlined text-secondary mt-1">schedule</span>
-<div>
-<h4 class="font-label-caps text-label-caps text-outline uppercase mb-1">Exhibition Hours</h4>
-<p class="font-body-md text-body-md text-primary font-bold">9:00 AM – 6:00 PM</p>
-<p class="font-body-md text-body-md text-on-surface-variant">Open to the Public (Free Admission)</p>
-</div>
-</div>
-<div class="bg-surface-container p-4 border border-gold-trim/50 mt-6">
-<p class="font-body-md text-body-md text-primary-container text-sm">
-<strong>Note:</strong> Some specific activities like the McDermott Workshop and Exhibition Guided Tours are marked as <em>(invited participants only)</em>. The general exhibition areas remain open to all visitors during operating hours.
-                            </p>
-</div>
-</div>
-</div>
-<div class="flex-1 w-full aspect-square md:aspect-[4/3] bg-surface border border-gold-trim/30 p-2 relative overflow-hidden"><div class="w-full h-full bg-surface-variant flex items-center justify-center relative overflow-hidden"><img class="object-cover w-full h-full absolute inset-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCVDtYP2G4judgecilqLRyoFwkGHg8cpsr5VVuhXD2aPsqw-C2hX7L0O_Nd_gufTtX1FDBniChMiaYdlRSZR8SRI-s2P5tHMSHL3KOVse6FgCKNVjUlsNHDAmzrnxnashU_qZG5TFJV3YElQ-_1XRYUJ_Dj2HwBN01bX1eJJwqv9mnQlsTwUvQyJrIVqfMexeJVRn4J-dFzJna9dBrGt_5hReS3Z5tX--6cMB25MvhsKRcCa1s3pHCVuJESpiNm6JVD245JEY63SQ"></div></div>
-</div>
-</section>
-</main>
-<!-- Footer -->
-<footer class="bg-inverse-surface dark:bg-ink-black full-width bottom py-section-gap border-t-2 border-gold-trim">
-<div class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop max-w-7xl mx-auto gap-gutter">
-<div class="mb-8 md:mb-0">
-<div class="text-label-caps font-headline-sm text-gold-trim mb-4">FREEDOM 250</div>
-<p class="text-body-md font-body-md text-surface dark:text-surface-variant max-w-sm">
-                    © 2026 U.S. Department of State. This is an official commemorative program.
+  </head>
+  <body
+    class="bg-background text-on-background font-body-md min-h-screen flex flex-col relative overflow-x-hidden"
+  >
+    <div
+      class="fixed inset-0 pointer-events-none bg-parchment-pattern opacity-50 z-[-1]"
+    ></div>
+    <!-- TopNavBar -->
+    <main class="flex-grow">
+      <!-- Hero Section -->
+      <section
+        class="relative pt-24 pb-24 px-margin-mobile md:px-margin-desktop overflow-hidden border-b border-gold-trim/30 bg-parchment-deep"
+      >
+        <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+          <div
+            class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12 border-b border-gold-trim/20 pb-8"
+          >
+            <div
+              class="order-1 md:order-1 flex justify-center w-full md:w-auto"
+            >
+              <img
+                alt="Freedom 250 Flag"
+                class="h-12 md:h-16 w-auto object-contain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAujMdP99k8PWCHdS1e6xXc9ILy9G0G40TezhFb5dFHPQWhC1rHcPAgKnbrOcUMS-wwUR8EhZwhFzE0y3jJZiNaG1b_e0xqfphIdWAwjHk6Yo5X7nnfmDDswXaftdLt037vNIBEEc41xx9HJWsW5o3OB3BmhDAogkLLPL5REMBu883jyPjvYiOLA6Xb8GjFWWXJKMQmMnE_IfDdLA0xPnn2OCz8wkQgSmVFzKUwV8JhJk29A7FXJpfsVeQLgaWP6YWij7x27JOEtP8"
+              />
+            </div>
+            <div
+              class="order-2 md:order-3 flex justify-center w-full md:w-auto"
+            >
+              <img
+                alt="U.S. Department of State Seal"
+                class="h-12 md:h-16 w-auto object-contain"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8cZURbqNaERkVGwGZSvEyouTt-0Lr3V46gLW-aaiGkr03dHB0NuDY6NQz7oFfke_pulv-FFyryF3Bx4AxDGfcQBfbDwTwZ3CfeS3aprn1jOGVAYVhsjszrWqeSzyEk7GO3YV4Mx03gL39-A9JPXHB_jytB3E3DV77y_XbScMT9jvpYWXalbfyRYKiQwzrsEsFg3KIfEWJX08M1mPsOS2RNMb5kDqeCCZ186ynVVATTtAk0kbrr2-lytijxWlCWtwvH3CjZ2VFCaM"
+              />
+            </div>
+            <div
+              class="order-3 md:order-2 flex flex-col items-center w-full md:w-auto"
+            >
+              <img
+                alt="American Corner Sabah Logo"
+                class="h-12 md:h-16 w-auto object-contain mb-4"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPgSq0DSUnx1SneEmGjFcsq88UOJ6AyoxrNgaiQBW-5wrjIQ5v396wJzjcYDlu8CD9FK8MDUlo88Iy4i-ix5hnGSlNK0ZwkTtpN6WQIvOQPMEPMuOzCVR_fG16sHA6yIZC8BDSWgKVrxLsCBKPY33xmm1SSq2WQ_mgvo8YW6EMZoQctQUdtFzebcG7uxDAVzDIw-oXP9JBvhwe2comNaALEBFwUQq3OOO9cBFsdA4sa0MEzCLDGDVVCuvzEoUQi1Z4FRaeF_MLYsE"
+              />
+              <p
+                class="font-label-caps text-label-caps text-gold-trim uppercase tracking-[0.3em] text-center"
+              >
+                American Corner Sabah presents
+              </p>
+            </div>
+          </div>
+          <div class="text-center max-w-4xl mx-auto">
+            <h1
+              class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4 tracking-widest"
+            >
+              Explore America in Sabah
+            </h1>
+            <p class="font-headline-sm text-headline-sm text-secondary mb-12">
+              Discover, Play, &amp; Create at Freedom 250!
+            </p>
+            <div
+              class="inline-flex flex-col md:flex-row items-center justify-center gap-8 px-12 py-6 bg-surface-container-lowest border-2 border-gold-trim/30 rounded-full shadow-2xl"
+            >
+              <div
+                class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary"
+              >
+                <span class="material-symbols-outlined text-gold-trim"
+                  >calendar_today</span
+                >
+                <span class="uppercase tracking-wider">1–7 September 2026</span>
+              </div>
+              <div class="hidden md:block w-[2px] h-6 bg-gold-trim/20"></div>
+              <div
+                class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary"
+              >
+                <span class="material-symbols-outlined text-gold-trim"
+                  >location_on</span
+                >
+                <span class="uppercase tracking-wider"
+                  >Sabah State Library, Tanjung Aru Branch</span
+                >
+              </div>
+              <div class="hidden md:block w-[2px] h-6 bg-gold-trim/20"></div>
+              <div
+                class="flex items-center gap-3 text-schedule-time font-schedule-time text-primary"
+              >
+                <span class="material-symbols-outlined text-gold-trim"
+                  >schedule</span
+                >
+                <span class="uppercase tracking-wider">9:00 AM – 6:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <!-- Chronological Spine (Schedule) -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-parchment-deep border-y border-gold-trim/20 relative"
+        id="schedule"
+      >
+        <div class="texture-overlay absolute inset-0 opacity-50 z-0"></div>
+        <div class="max-w-5xl mx-auto relative z-10">
+          <div class="text-center mb-16">
+            <h2 class="font-headline-md text-headline-md text-primary mb-2">
+              Program Schedule
+            </h2>
+            <p class="font-label-caps text-label-caps text-gold-trim uppercase">
+              1–7 September 2026
+            </p>
+          </div>
+          <!-- Timeline Grid -->
+          <div class="relative grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-0">
+            <!-- Timeline Track (Desktop central, Mobile left) -->
+            <div
+              class="hidden md:block absolute left-1/2 top-0 bottom-0 w-[2px] bg-gold-trim/40 -translate-x-1/2 z-0"
+            ></div>
+            <div
+              class="md:hidden absolute left-4 top-0 bottom-0 w-[2px] bg-gold-trim/40 z-0"
+            ></div>
+            <!-- Sept 1 -->
+            <div
+              class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12"
+            >
+              <div
+                class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0"
+              >
+                <h3 class="font-headline-sm text-headline-sm text-secondary">
+                  1 September 2026
+                </h3>
+                <p
+                  class="font-label-caps text-label-caps text-on-surface-variant"
+                >
+                  (Tuesday)
                 </p>
-<p class="text-body-md font-body-md text-surface/60 mt-2 text-sm italic">An American Corner Sabah program.</p>
-</div>
-</div>
-</footer>
-
-
-</body></html>
+              </div>
+              <!-- Marker -->
+              <div
+                class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center"
+              >
+                ★
+              </div>
+              <div class="md:w-1/2 md:pl-12 pl-10 w-full">
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >9:00 AM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - Charade</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour 53 mins)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >11:30 AM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - The Golden Twenties</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >1:00 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - Maker: An Exploration of the Maker
+                      Movement in America</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour 6 mins)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >2:30 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - His Girl Friday</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour 32 mins)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-secondary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >4:30 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - Night of the Living Dead</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour 36 mins)
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Sept 2 -->
+            <div
+              class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12"
+            >
+              <div
+                class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0 md:order-1 order-1"
+              >
+                <h3
+                  class="font-headline-sm text-headline-sm text-primary-container"
+                >
+                  2 September 2026
+                </h3>
+                <p
+                  class="font-label-caps text-label-caps text-on-surface-variant"
+                >
+                  (Wednesday)
+                </p>
+              </div>
+              <!-- Marker -->
+              <div
+                class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center"
+              >
+                ★
+              </div>
+              <div class="md:w-1/2 md:pl-12 pl-10 w-full md:order-2 order-2">
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-primary-container p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20"
+                  >
+                    Invited Only
+                  </div>
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >10:00 AM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Exhibition Guided Tour, Trivia &amp; Film Screening</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (4 hours)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-primary-container p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >3:00 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Film Screening - Plan 9 from Outer Space</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (1 hour 19 mins)
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Sept 3 -->
+            <div
+              class="col-span-1 md:col-span-12 relative flex flex-col md:flex-row items-start mb-12"
+            >
+              <div
+                class="md:w-1/2 md:pr-12 md:text-right pl-10 md:pl-0 w-full mb-4 md:mb-0"
+              >
+                <h3 class="font-headline-sm text-headline-sm text-tertiary">
+                  3 September 2026
+                </h3>
+                <p
+                  class="font-label-caps text-label-caps text-on-surface-variant"
+                >
+                  (Thursday)
+                </p>
+              </div>
+              <!-- Marker -->
+              <div
+                class="absolute left-[-5px] md:left-1/2 md:-translate-x-1/2 top-1 text-gold-trim z-10 bg-parchment-deep rounded-full w-6 h-6 flex items-center justify-center"
+              >
+                ★
+              </div>
+              <div class="md:w-1/2 md:pl-12 pl-10 w-full">
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20"
+                  >
+                    Invited Only
+                  </div>
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >9:00 AM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >McDermott STEM Workshop Session 1</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (2 hours)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20"
+                  >
+                    Invited Only
+                  </div>
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >11:00 AM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Exhibition Guided Tour &amp; Trivia</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20"
+                  >
+                    Invited Only
+                  </div>
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >2:00 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >McDermott STEM Workshop Session 2</span
+                    >
+                  </div>
+                  <p
+                    class="font-label-caps text-label-caps text-outline ml-0 sm:ml-[88px]"
+                  >
+                    (2 hours)
+                  </p>
+                </div>
+                <div
+                  class="bg-surface-container-lowest border-l-4 border-tertiary p-4 shadow-[inset_0_0_0_1px_rgba(197,160,89,0.3)] mb-4 relative overflow-hidden"
+                >
+                  <div
+                    class="absolute top-2 right-2 bg-pending-brown/10 text-pending-brown px-2 py-1 text-[10px] font-bold uppercase tracking-wider border border-pending-brown/20"
+                  >
+                    Invited Only
+                  </div>
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-baseline gap-2 mb-1 pr-20"
+                  >
+                    <span
+                      class="font-schedule-time text-schedule-time text-primary-container min-w-[80px]"
+                      >4:00 PM</span
+                    >
+                    <span
+                      class="font-body-md text-body-md text-primary font-medium"
+                      >Exhibition Guided Tour &amp; Trivia</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Sept 4-7 Pending -->
+          </div>
+        </div>
+      </section>
+      <!-- Exhibition Areas (Bento Grid Style) -->
+      <!-- Visit Info -->
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low border-t border-gold-trim/20 relative overflow-hidden"
+        id="highlights"
+      >
+        <div class="max-w-7xl mx-auto relative z-10">
+          <div class="text-center mb-16">
+            <h2 class="font-headline-md text-headline-md text-primary mb-2">
+              Exhibition Highlights
+            </h2>
+            <p class="font-label-caps text-label-caps text-gold-trim uppercase">
+              Explore the Showcase
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div
+              class="bg-surface-container-lowest p-8 border border-gold-trim/30 shadow-2xl flex flex-col items-center text-center"
+            >
+              <span
+                class="material-symbols-outlined text-secondary text-headline-md mb-4"
+                >business_center</span
+              >
+              <h3 class="font-headline-sm text-headline-sm text-primary mb-4">
+                American Companies Showcase
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Discover innovation and business excellence from leading U.S.
+                organizations.
+              </p>
+            </div>
+            <div
+              class="bg-surface-container-lowest p-8 border border-gold-trim/30 shadow-2xl flex flex-col items-center text-center"
+            >
+              <span
+                class="material-symbols-outlined text-secondary text-headline-md mb-4"
+                >school</span
+              >
+              <h3 class="font-headline-sm text-headline-sm text-primary mb-4">
+                EducationUSA
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Comprehensive resources and guidance for pursuing higher
+                education in the United States.
+              </p>
+            </div>
+            <div
+              class="bg-surface-container-lowest p-8 border border-gold-trim/30 shadow-2xl flex flex-col items-center text-center"
+            >
+              <span
+                class="material-symbols-outlined text-secondary text-headline-md mb-4"
+                >palette</span
+              >
+              <h3 class="font-headline-sm text-headline-sm text-primary mb-4">
+                Interactive Games &amp; Art Murals
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Engaging activities for all ages including a collaborative art
+                mural project.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="py-section-gap px-margin-mobile md:px-margin-desktop bg-parchment-deep border-t border-gold-trim/20"
+        id="visit"
+      >
+        <div
+          class="max-w-4xl mx-auto flex flex-col md:flex-row gap-12 items-center"
+        >
+          <div class="flex-1">
+            <h2 class="font-headline-md text-headline-md text-primary mb-6">
+              Plan Your Visit
+            </h2>
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-secondary mt-1"
+                  >location_on</span
+                >
+                <div>
+                  <h4
+                    class="font-label-caps text-label-caps text-outline uppercase mb-1"
+                  >
+                    Location
+                  </h4>
+                  <p class="font-body-md text-body-md text-primary font-bold">
+                    Sabah State Library (Tanjung Aru Branch)
+                  </p>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Pekan Tanjung Aru, 88100<br />Kota Kinabalu, Sabah
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="material-symbols-outlined text-secondary mt-1"
+                  >schedule</span
+                >
+                <div>
+                  <h4
+                    class="font-label-caps text-label-caps text-outline uppercase mb-1"
+                  >
+                    Exhibition Hours
+                  </h4>
+                  <p class="font-body-md text-body-md text-primary font-bold">
+                    9:00 AM – 6:00 PM
+                  </p>
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    Open to the Public (Free Admission)
+                  </p>
+                </div>
+              </div>
+              <div
+                class="bg-surface-container p-4 border border-gold-trim/50 mt-6"
+              >
+                <p
+                  class="font-body-md text-body-md text-primary-container text-sm"
+                >
+                  <strong>Note:</strong> Some specific activities like the
+                  McDermott Workshop and Exhibition Guided Tours are marked as
+                  <em>(invited participants only)</em>. The general exhibition
+                  areas remain open to all visitors during operating hours.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex-1 w-full aspect-square md:aspect-[4/3] bg-surface border border-gold-trim/30 p-2 relative overflow-hidden"
+          >
+            <div
+              class="w-full h-full bg-surface-variant flex items-center justify-center relative overflow-hidden"
+            >
+              <img
+                class="object-cover w-full h-full absolute inset-0"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCVDtYP2G4judgecilqLRyoFwkGHg8cpsr5VVuhXD2aPsqw-C2hX7L0O_Nd_gufTtX1FDBniChMiaYdlRSZR8SRI-s2P5tHMSHL3KOVse6FgCKNVjUlsNHDAmzrnxnashU_qZG5TFJV3YElQ-_1XRYUJ_Dj2HwBN01bX1eJJwqv9mnQlsTwUvQyJrIVqfMexeJVRn4J-dFzJna9dBrGt_5hReS3Z5tX--6cMB25MvhsKRcCa1s3pHCVuJESpiNm6JVD245JEY63SQ"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-inverse-surface dark:bg-ink-black full-width bottom py-section-gap border-t-2 border-gold-trim"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-start w-full px-margin-desktop max-w-7xl mx-auto gap-gutter"
+      >
+        <div class="mb-8 md:mb-0">
+          <div class="text-label-caps font-headline-sm text-gold-trim mb-4">
+            FREEDOM 250
+          </div>
+          <p
+            class="text-body-md font-body-md text-surface dark:text-surface-variant max-w-sm"
+          >
+            © 2026 U.S. Department of State. This is an official commemorative
+            program.
+          </p>
+          <p
+            class="text-body-md font-body-md text-surface/60 mt-2 text-sm italic"
+          >
+            An American Corner Sabah program.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
